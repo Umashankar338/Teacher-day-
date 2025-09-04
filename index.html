@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Teachers' Day</title>
+  
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --ink: #e5e7eb;
+      --muted: #9ca3af;
+      --brand: #f59e0b;
+      --brand-2: #7c3aed;
+      --accent: #22d3ee;
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color: var(--ink);
+      background: linear-gradient(180deg, #0b1020, #0a0f1a 40%, var(--bg));
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+
+    .hero {
+      position: relative;
+      padding: 64px 24px 48px;
+      text-align: center;
+      border-radius: var(--radius);
+      background: rgba(17,24,39,.6);
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 20px 0 10px; font-size: 2.5rem; }
+    .hero p { margin: 0; color: var(--muted); }
+
+    .hero img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      box-shadow: var(--shadow);
+    }
+
+    .ribbon {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      background: linear-gradient(90deg, rgba(245, 158, 11, .2), rgba(124, 58, 237, .2));
+      border: 1px solid rgba(255,255,255,.1);
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; margin-top: 26px; }
+    .col-6 { grid-column: span 6; }
+    .col-4 { grid-column: span 4; }
+    .col-12 { grid-column: span 12; }
+    @media (max-width: 980px) { .col-6, .col-4 { grid-column: span 12; } }
+
+    .card {
+      border-radius: var(--radius);
+      background: rgba(17,24,39,.85);
+      border: 1px solid rgba(255,255,255,.06);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+    .card h3 { margin: 6px 0 10px; font-size: 1.2rem; }
+    .card p { margin: 0; line-height: 1.55; color: var(--ink); }
+    .tag { display: inline-block; padding: 4px 10px; font-size: .75rem; font-weight: 700; border-radius: 999px; background: linear-gradient(90deg, #22d3ee, #f59e0b); color: #0b1220; }
+
+    .note { margin: 28px auto 0; max-width: 800px; text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <!-- Teacher's Photo -->
+      <img src="sir .jpg" alt="Teacher's Photo" />
+      <h1>Happy Teachers' Day</h1>
+      <p>To the mentor who ignites curiosity, shapes character, and opens doors to possibility — どうも ありがとう ございます.</p>
+      <div class="ribbon">With respect, gratitude, and love</div>
+    </header>
+
+    <!-- Wishes Grid -->
+    <section class="grid">
+      <article class="card col-6">
+        <span class="tag">Heartfelt</span>
+        <h3>To the teacher who believed in me</h3>
+        <p>Your patience turned confusion into clarity, and your faith turned effort into achievement. Thank you for seeing potential before I saw it in myself.</p>
+      </article>
+
+      <article class="card col-6">
+        <span class="tag">Formal</span>
+        <h3>With sincere appreciation</h3>
+        <p>Your guidance, discipline, and dedication have made a lasting impact on our learning and character. We extend our heartfelt wishes and respect to you on this Teachers' Day.</p>
+      </article>
+
+      <article class="card col-12">
+        <span class="tag">Personal Note</span>
+        <h3>Dear Anand Raj Sensi,</h3>
+        <p>Your classes changed the way I think and the way I see myself. Thank you for encouraging me to ask better questions and to never give up. Wishing you health, happiness, and endless inspiration. Happy Teachers' Day! sir</p>
+        <p class="sig">— Shankar</p>
+      </article>
+    </section>
+
+    
+  </div>
+</body>
+</html>
